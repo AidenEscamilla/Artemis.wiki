@@ -1,3 +1,23 @@
+# Product Development
+1. **Project Initiation**
+
+   i. **Project Overview**
+      - **Purpose and Goals:** The purpose of this project is to create a centralized application to _**track the progress of multiple job applications efficiently**_. The primary goals are to streamline the job application process, provide quick and easy input of application details, and enhance tracking capabilities for job statuses and interview data. The app aims to be a user-friendly tool that simplifies and organizes the job search process for the user (myself).
+
+   ii. **Project Scope**
+      - **Features and Functionalities:**
+         1. **Quick Application Input:** Enable users to input job application details swiftly and easily.
+         2. **Efficient Tracking:** Facilitate the input of tracking information such as job status and interview data for each application.
+         3. **Priority Recognition:** Implement a visual system that allows users to recognize the priority of each application at a glance.
+
+      - **Boundaries and Limitations:**
+         1. **Requires User Input for Tracking:** Tracking information, such as job status and interview data, relies on user input to maintain accuracy and relevance.
+         2. **Database Size Limitations (TBD):** The maximum size and storage capacity of the database will be determined during the development process (TBD).
+         3. **Written in Ruby on Rails:** The application will be developed using the Ruby on Rails framework.
+
+
+
+
 # Class models
 ## Model relation diagram
 
