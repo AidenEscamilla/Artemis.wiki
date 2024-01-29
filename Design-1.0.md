@@ -12,7 +12,7 @@
 
       - **Boundaries and Limitations:**
          1. **Requires User Input for Tracking:** Tracking information, such as job status and interview data, relies on user input to maintain accuracy and relevance.
-         2. **Database Size Limitations (TBD):** The maximum size and storage capacity of the database will be determined during the development process (TBD).
+         2. **Database Size Limitations (TBD):** Postgres will be the primary database language. The maximum size and storage capacity of the database will be determined during the development process (TBD).
          3. **Written in Ruby on Rails:** The application will be developed using the Ruby on Rails framework.
 
 
