@@ -1,47 +1,44 @@
 # Deliverables / Timeline for Artemis
 
-## 1. **Project Initiation and Database Setup**
+#### 1. **Project Initiation and Database Setup**
 - **Home Page**
     - Initial layout and structure for the home page.
 - **Database Models**
     - Define and set up all database models for the application.
 
-## 2. **Employers Module**
+## CRUD Setup
 
-- **Employers**
-    - Implement CRUD functionality for Employers: index, show, new, edit.
+#### 2. **Employers Module**
 
-## 3. **Job Applications Module**
+- Implement CRUD functionality for Employers: index, show, new, edit.
 
-- **Job Applications**
-    - Implement CRUD functionality for Job Applications: index, show, new, edit.
+#### 3. **Job Applications Module**
 
-## 4. **Job Description Module**
+- Implement CRUD functionality for Job Applications: index, show, new, edit.
 
-- **Job Descriptions**
-    - Implement CRUD functionality for Job Descriptions: index, show, new, edit.
+#### 4. **Job Description Module**
 
-## 5. **Interviews Module**
+- Implement CRUD functionality for Job Descriptions: index, show, new, edit.
 
-- **Interviews**
-    - Implement CRUD functionality for Interviews: index, show, new, edit.
+#### 5. **Interviews Module**
 
-## 6. **Supporting Documents Module**
+- Implement CRUD functionality for Interviews: index, show, new, edit.
 
-- **Supporting Documents**
-    - Implement CRUD functionality for Supporting Documents: index, show, new, edit.
+#### 6. **Supporting Documents Module**
 
-## 7. **Job Offers Module**
+- Implement CRUD functionality for Supporting Documents: index, show, new, edit.
 
-- **Job Offers**
-    - Implement CRUD functionality for Job Offers: index, show, new, edit.
+#### 7. **Job Offers Module**
 
-## 8. **Model Enhancement**
+- Implement CRUD functionality for Job Offers: index, show, new, edit.
 
-- **Add & Implement :archived Status**
-    - Add and implement the `:archived` status to all models.
+## First Feature
 
-## 9. **Job Application Input and Documentation**
+#### 8. **Model Enhancement**
+
+- Add and implement the `:archived` status to all models.
+
+#### 9. **Job Application Input and Documentation**
 
 - **Input Job Applications (Personal Use)**
     - Test & analyze the app & database against my own data input.
@@ -49,7 +46,9 @@
 - **Document Results**
     - Create documentation for CRUD page-flow, database schema, and `:archive` feature.
 
-## 10. **User Interface Enhancement**
+## Front End
+
+#### 10. **User Interface Enhancement**
 
 - **Sketch Job Applications #index and #show**
     - Design sketches for CSS and HTML enhancements.
@@ -60,7 +59,7 @@
 - **Copy Enhancements to Other Pages**
     - Extend the UI enhancements to other relevant pages.
 
-## 11. **Home Page Enhancement**
+#### 11. **Home Page Enhancement**
 
 - **Sketch Home Page**
     - Design sketches for CSS and HTML enhancements.
@@ -71,29 +70,27 @@
 - **Document Results**
     - Create documentation for the UI enhancements.
 
-## 12. **Additional Feature Implementation**
+## Second Feature
 
-- **Write URL Crawler for Job Descriptions**
-    - Develop a URL crawler for fetching job descriptions.
+#### 12. **Additional Feature Implementation**
 
-- **Parse Correct Information**
-    - Implement parsing logic to extract correct information.
+1. Develop a URL crawler for fetching job descriptions.
 
-- **Attach to Job Description #new**
-    - Integrate the crawler results with the Job Description module.
+2. Implement parsing logic to extract correct information.
 
-- **Document Results**
-    - Create documentation for the added feature.
+3. Integrate the crawler results with the Job Description module.
 
-## 13. **Repository and Deployment Preparation**
+4. Create documentation for the added feature.
 
-- **Verify Repository Clone-ability**
+#### 13. **Repository and Deployment Preparation**
+
+- **Clean Up Repository**
     - Ensure the repository is easy to clone and setup.
 
 - **Update Quick Start Guide**
     - Confirm the quick start guide is accurate and helpful.
 
-## 14. **Data Security Research and Implementation Planning**
+#### 14. **Data Security Research and Implementation Planning**
 
 - **Research Industry Standard Data Security**
     - Investigate and understand industry-standard data security practices.
@@ -101,12 +98,12 @@
 - **Replan for Implementation**
     - Break down the implementation plan based on security findings.
 
-## 15. **Data Security Implementation**
+#### 15. **Data Security Implementation**
 
 - **Implement Data Security Measures**
     - Implement the planned data security measures.
 
-## 16. **Final Checks and Deployment**
+#### 16. **Final Checks and Deployment**
 
 - **Final Testing**
     - Conduct comprehensive testing, including security checks.
