@@ -16,7 +16,7 @@
          3. **Written in Ruby on Rails:** The application will be developed using the Ruby on Rails framework.
 
 ## 2. **Planning Phase**
-- Link to timeline page
+- [Link to timeline page](#project-deliverables-timeline-1.0)
 
 # Class models
 ## Model relation diagram
