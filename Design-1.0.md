@@ -31,8 +31,9 @@ Notes:
 ```mermaid
 classDiagram
 
-Employer "1" <|-- "1..*" JobApplication
 Employer "1" <|-- "1..*" PointOfContact
+Employer "1" <|-- "1..*" JobApplication
+
 class Employer{
  -uuid id
  +String name
@@ -42,9 +43,9 @@ class Employer{
  +hash address
 }
 
+JobApplication "1" <|-- "0..1" PointOfContact
 JobApplication "1" <|-- "1" JobDescription
 JobApplication "1" <|-- "0..n" Interview
-JobApplication "1" <|-- "0..1" PointOfContact
 JobApplication "1" <|-- "1..n" SupportingDocument
 JobApplication "1" <|-- "0..1" JobOffer
 
@@ -52,7 +53,6 @@ JobApplication : -uuid id
 JobApplication : -uuid employer_id
 JobApplication : +String title
 JobApplication : +Enum status
-
 
 class JobDescription{
  -uuid id
